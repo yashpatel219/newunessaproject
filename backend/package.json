@@ -1,0 +1,33 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "npx playwright install chromium",
+    "build": "echo 'No build step required'"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.5",
+    "agenda": "^5.0.0",
+    "axios": "^1.12.2",
+    "bullmq": "^5.58.7",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.2",
+    "express": "^4.21.2",
+    "ioredis": "^5.8.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.18.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.5",
+    "playwright": "^1.44.1",
+    "razorpay": "^2.9.6",
+    "socket.io": "^4.7.1"
+  }
+}
